@@ -1,16 +1,25 @@
-# moodbound.app
+# Moodbound — marketing site
 
-Marketing site for [Moodbound](https://github.com/Evoke4350/moodbound-free), hosted on GitHub Pages.
+Source for [moodbound.app](https://moodbound.app), the landing page for the [Moodbound](https://github.com/Evoke4350/moodbound-free) iOS app.
 
-Plain static HTML + one CSS file. No build step, no JS, no tracking.
+Moodbound is a free, open source mood tracker built for bipolar disorder. It reads Apple Health data and uses Bayesian models to detect pattern shifts you might miss. On-device, no accounts, no tracking. [Free on the App Store.](https://apps.apple.com/us/app/moodbound/id6752506815)
+
+## About this repo
+
+Plain static HTML and one stylesheet. No build step. No JavaScript. No analytics. Hosted on GitHub Pages with a custom domain via Porkbun DNS.
 
 ## Files
 
-- `index.html` — landing page
-- `privacy.html` — privacy policy
-- `styles.css` — all styles
-- `icon.png` — app icon, also used as favicon and social image
-- `.nojekyll` — disables GitHub's Jekyll processing
+| File           | Purpose                                           |
+|----------------|---------------------------------------------------|
+| `index.html`   | Landing page                                      |
+| `privacy.html` | Privacy policy                                    |
+| `styles.css`   | All styles (Fraunces + Newsreader, light/dark)    |
+| `icon.png`     | App icon. Used as favicon and OpenGraph image     |
+| `CNAME`        | Points GitHub Pages at `moodbound.app`            |
+| `robots.txt`   | Allows all crawlers, points to sitemap            |
+| `sitemap.xml`  | Lists the two pages                               |
+| `.nojekyll`    | Disables GitHub's Jekyll processing               |
 
 ## Local preview
 
@@ -19,6 +28,10 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-## Deploy
+## Design notes
 
-Push to `main`. In repo settings, enable GitHub Pages from the `main` branch, root folder. Point the custom domain at `moodbound.app` if using one.
+Editorial-botanical direction. Serif typography (Fraunces display, Newsreader body) served via [fonts.bunny.net](https://fonts.bunny.net), a privacy-respecting Google Fonts mirror. Paper-and-ink palette pulled from the app icon. Respects `prefers-reduced-motion` and `prefers-color-scheme`. Skip link, focus rings, semantic landmarks.
+
+## License
+
+MIT. Same as the app.
