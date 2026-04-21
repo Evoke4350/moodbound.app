@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy · Moodbound</title>
+<meta name="description" content="Moodbound privacy policy. No accounts, no analytics, no telemetry, no cloud sync. Data stays on your device.">
+<meta name="theme-color" content="#17152a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:300,400,500,600,400i,500i|newsreader:400,500,600,400i,500i&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <img src="icon.png" alt="" width="34" height="34" decoding="async">
+      <span>Moodbound</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="index.html#what">What</a>
+      <a href="index.html#how">How</a>
+      <a href="index.html#features">Features</a>
+      <a href="index.html#privacy">Privacy</a>
+      <a href="index.html#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="section">
+  <div class="wrap prose">
+
+    <p class="eyebrow">Policy · April 2026</p>
+    <h1 style="font-size: clamp(2.25rem, 4vw + 1rem, 3.5rem); margin-bottom: var(--s-5);">Privacy.</h1>
+
+    <h2>The short version</h2>
+    <p class="dropcap">Moodbound has no backend, no accounts, no analytics, no telemetry, and no cloud sync. Your check-ins, health permissions, and the model's output stay on your device, in encrypted storage managed by iOS.</p>
+    <p>One feature makes a network call, described below: <em>weather lookups</em>. An optional AI companion (the NVC Rephraser) is available if you build from source; see the bottom of this page.</p>
+
+    <div class="dinkus" aria-hidden="true"></div>
+
+    <h2>What the app stores</h2>
+    <p>All of the following lives in SwiftData on your iPhone:</p>
+    <ul class="plain">
+      <li>Mood check-ins (mood, energy, sleep, anxiety, irritability, notes, weather snapshot, health metrics).</li>
+      <li>Medications, dosages, schedules, and adherence events.</li>
+      <li>Trigger factors and their occurrences.</li>
+      <li>Your safety plan and support contacts.</li>
+      <li>Reminder preferences.</li>
+    </ul>
+    <p>Uninstalling the app deletes all of it. You can export a JSON backup from Settings at any time.</p>
+
+    <h2>Apple Health</h2>
+    <p>With your permission, Moodbound reads sleep, resting heart rate, HRV (SDNN), step count, and mindful minutes from HealthKit. It writes State of Mind (on iOS 18+) and a short mindful session per check-in.</p>
+    <p>HealthKit permissions are granular. You choose what to share. You can revoke anything from the Health app → Sharing → Moodbound. Apple Health data read by the app is used locally and is not transmitted anywhere.</p>
+
+    <div class="dinkus" aria-hidden="true"></div>
+
+    <h2>Network calls</h2>
+
+    <h3>Weather (Open-Meteo)</h3>
+    <p>When you log a check-in, Moodbound can attach a weather snapshot (temperature, precipitation). To do that, your current location is reduced to one-kilometre accuracy and sent to Open-Meteo (a free, unauthenticated weather API) over HTTPS. Open-Meteo does not require an account. The coordinates are discarded after the lookup.</p>
+    <p>You can disable weather in Settings.</p>
+
+
+    <h2>What is not collected</h2>
+    <ul class="plain">
+      <li>No accounts. There is no sign-up, no email, no user ID.</li>
+      <li>No analytics. No third-party SDKs of any kind.</li>
+      <li>No crash reports sent to us. Crash reports you share with Apple follow Apple's privacy policy.</li>
+      <li>No advertising identifiers. No tracking.</li>
+      <li>No cloud sync. Your data never leaves your device except for weather lookups, as described above.</li>
+    </ul>
+
+    <div class="dinkus" aria-hidden="true"></div>
+
+    <h2>Source builds: optional AI companion</h2>
+    <p>This section does not apply to the App Store version.</p>
+    <p>The open source code includes an optional NVC Rephraser, a recommended AI companion. It is not shipped in the App Store build and is only available if you compile from source and supply your own AWS credentials.</p>
+    <p>The rephraser uses AWS Bedrock (Amazon Nova 2 Lite) to convert reactive statements into the four-part Nonviolent Communication format: <em>observation, feeling, need, request</em>. When you invoke it, the text you entered is sent to AWS Bedrock over HTTPS and a rephrased version comes back. AWS Bedrock's data handling is governed by <a href="https://aws.amazon.com/bedrock/faqs/">AWS's terms</a>. The app does not attach your identity or your mood data to these requests. If you never invoke the rephraser, no text is ever sent.</p>
+
+    <div class="dinkus" aria-hidden="true"></div>
+
+    <h2>Children</h2>
+    <p>Moodbound is not directed at children under 13 and we do not knowingly collect information from them. The App Store age rating reflects the mental health content in the app.</p>
+
+    <h2>Changes</h2>
+    <p>If the privacy practices change in any substantive way, this page will be updated and the change will be noted in the app's release notes. Prior versions are visible in <a href="https://github.com/Evoke4350/moodbound-free/commits/main">the git history</a>.</p>
+
+    <h2>Contact</h2>
+    <p>Questions or concerns: open an issue at <a href="https://github.com/Evoke4350/moodbound-free/issues">github.com/Evoke4350/moodbound-free</a>.</p>
+
+    <p style="margin-top: var(--s-7);"><a href="index.html">← Back to Moodbound</a></p>
+
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Moodbound is open source under the MIT license.</p>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/Evoke4350/moodbound-free">Source</a>
+      <a href="https://github.com/Evoke4350/moodbound-free/blob/main/LICENSE">License</a>
+      <a href="https://github.com/Evoke4350/moodbound-free/issues">Issues</a>
+    </nav>
+    <p class="crisis">If you are in crisis, please contact a local crisis line. In the US: call or text 988.</p>
+  </div>
+</footer>
+
+</body>
+</html>

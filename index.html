@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moodbound: mood tracking built for bipolar disorder</title>
+<meta name="description" content="On-device mood tracking for bipolar disorder. Reads Apple Health, detects pattern shifts with Bayesian models, warns you when something is changing. Free and open source on the App Store.">
+<meta name="theme-color" content="#17152a" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f2ede2" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="Moodbound">
+<meta property="og:description" content="Mood tracking built for bipolar disorder. On-device. Open source. Free on the App Store.">
+<meta property="og:image" content="icon.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="icon.png" type="image/png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.bunny.net" crossorigin>
+<link rel="stylesheet" href="https://fonts.bunny.net/css?family=fraunces:300,400,500,600,400i,500i|newsreader:400,500,600,400i,500i&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <img src="icon.png" alt="" width="34" height="34" decoding="async">
+      <span>Moodbound</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#what">What</a>
+      <a href="#how">How</a>
+      <a href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <img class="hero-mark" src="icon.png" alt="Moodbound app icon: a letter shaped from lavender flowers on dark indigo.">
+    <div class="hero-text">
+      <h1>Moodbound<em>.</em></h1>
+      <p class="hero-sub">Mood tracking, built for <em>bipolar disorder</em>.</p>
+      <p class="hero-meta"><span>On-device</span><span>Open source</span><span>iPhone</span></p>
+      <p>The condition itself can prevent you from noticing your own shifts. Moodbound reads your Apple Health data, detects pattern changes with Bayesian models, and tells you calmly when something is moving.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://apps.apple.com/us/app/moodbound/id6752506815">Get it free on the App Store</a>
+        <a class="btn btn-ghost" href="https://github.com/Evoke4350/moodbound-free">View the source</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="dinkus" aria-hidden="true"></div>
+
+<section id="what" class="section">
+  <div class="wrap prose">
+    <p class="eyebrow">No. 01 · What it is</p>
+    <h2>A diary is not always enough.</h2>
+    <p class="dropcap">Most mood tracking apps are diaries. You log, you read it back, you interpret it yourself. That works for some people. For <em>bipolar disorder</em>, where the condition itself can prevent you from noticing your own shifts, a diary is not enough.</p>
+    <p>Moodbound runs probabilistic models against your check-ins and your biometric data to catch what you might miss. Low HRV for three days. Sleep dropping below six hours. Activity cratering. Those patterns mean something, and Moodbound connects them to your mood trajectory automatically.</p>
+
+    <h3>Who this is for</h3>
+    <ul class="plain">
+      <li>People living with bipolar I or II who want earlier warning than they get from memory alone.</li>
+      <li>People working with a clinician who want a better record between appointments.</li>
+      <li>People who want their data to stay on their phone.</li>
+    </ul>
+
+    <h3>Who this is not for</h3>
+    <ul class="plain">
+      <li>This is not a diagnostic tool. It will not tell you whether you have bipolar disorder.</li>
+      <li>This is not a replacement for clinical care, therapy, or medication management.</li>
+      <li>This is not a crisis service. If you are in crisis, please call a local crisis line or 988 in the US.</li>
+    </ul>
+  </div>
+</section>
+
+<div class="dinkus" aria-hidden="true"></div>
+
+<section id="how" class="section">
+  <div class="wrap prose">
+    <p class="eyebrow">No. 02 · How it works</p>
+    <h2>Four steps, running quietly in the background.</h2>
+
+    <ol class="steps">
+      <li>
+        <div>
+          <h3>You check in</h3>
+          <p>A short daily check-in: where you are on a seven-point mood scale, how you slept, energy, anxiety, irritability, medications, triggers, a note if you want. Most days it takes under a minute.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>It reads your body</h3>
+          <p>With your permission, Moodbound pulls sleep, resting heart rate, heart rate variability, step count, and mindful minutes from Apple Health. You choose sleep-only, full integration, or nothing at all.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>It looks for shifts</h3>
+          <p>Bayesian safety scoring, change-point detection, Wasserstein drift, a hidden Markov model for latent states. It notices when your recent pattern diverges from your usual one.</p>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h3>It tells you, calmly</h3>
+          <p>Four severity tiers, no alarms, no shame language. You get information you can take to your clinician, your partner, or just your own reflection.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<div class="dinkus" aria-hidden="true"></div>
+
+<section id="features" class="section">
+  <div class="wrap prose">
+    <p class="eyebrow">No. 03 · Features</p>
+    <h2>What's inside.</h2>
+
+    <div class="feature">
+      <h3>Check-ins</h3>
+      <ul class="plain">
+        <li>Seven-point mood scale from severe depression to mania.</li>
+        <li>Energy, sleep hours, irritability, anxiety.</li>
+        <li>Medication adherence with structured tracking.</li>
+        <li>Custom trigger factors with intensity ratings.</li>
+        <li>Free-form notes.</li>
+        <li>Adaptive prompts that suggest what to log next, ranked by how much new information it would give the model.</li>
+      </ul>
+    </div>
+
+    <div class="feature">
+      <h3>Apple Health</h3>
+      <ul class="plain">
+        <li><strong>Reads:</strong> sleep, resting heart rate, HRV (SDNN), step count, mindful minutes.</li>
+        <li><strong>Writes:</strong> State of Mind (iOS 18+), one mindful session per check-in.</li>
+        <li>Granular opt-in. Sleep-only or full integration. You can revoke anytime from the Health app.</li>
+      </ul>
+    </div>
+
+    <div class="feature">
+      <h3>Analytics</h3>
+      <ul class="plain">
+        <li>Bayesian safety engine with four tiers: none, elevated, high, critical.</li>
+        <li>Online change-point detection for episode transitions.</li>
+        <li>Conformal prediction intervals on 7-day risk forecasts.</li>
+        <li>Wasserstein drift scoring for stability.</li>
+        <li>Hidden Markov model over latent states: depressive, stable, elevated, unstable.</li>
+        <li>Medication trajectory analysis.</li>
+        <li>Trigger attribution ranking.</li>
+        <li>Weather correlation (rain, temperature).</li>
+      </ul>
+    </div>
+
+    <div class="feature">
+      <h3>Safety planning</h3>
+      <div>
+        <p class="cw"><strong>Heads up:</strong> this section briefly mentions warning signs and crisis planning. Skip to <a href="#privacy">the next section</a> if you need to.</p>
+        <ul class="plain">
+          <li>An editable safety plan: warning signs, coping strategies, emergency steps.</li>
+          <li>Support contacts with one-tap calling.</li>
+          <li>Risk assessment combines mood, sleep, HRV, heart rate, and activity signals.</li>
+          <li>Non-clinical language throughout. No diagnoses, no medical claims.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="dinkus" aria-hidden="true"></div>
+
+<section id="privacy" class="section">
+  <div class="wrap prose">
+    <p class="eyebrow">No. 04 · Privacy</p>
+    <h2>Your data belongs in one place: your phone.</h2>
+    <p class="dropcap">No accounts. No sign-up. No analytics. No telemetry. No cloud sync. Your check-ins, your Apple Health permissions, and the model's output all stay on your device, in encrypted storage.</p>
+
+    <h3>What leaves your phone</h3>
+    <ul class="plain">
+      <li><strong>Weather.</strong> Your location at one-kilometre accuracy goes to Open-Meteo, then is discarded.</li>
+    </ul>
+    <p>That's the only thing. Nothing else.</p>
+
+    <h3>What we don't do</h3>
+    <ul class="plain">
+      <li>We don't have a backend. There is no <em>we</em> server-side.</li>
+      <li>We don't sell, share, or aggregate your data. There's nothing to sell or share.</li>
+      <li>We don't collect crash reports, usage stats, or identifiers.</li>
+    </ul>
+
+    <p>Full details: <a href="privacy.html">Privacy policy</a>. Everything here is verifiable; <a href="https://github.com/Evoke4350/moodbound-free">the source is public</a>.</p>
+  </div>
+</section>
+
+<div class="dinkus" aria-hidden="true"></div>
+
+<section id="faq" class="section">
+  <div class="wrap prose">
+    <p class="eyebrow">No. 05 · Questions</p>
+    <h2>Things people have asked.</h2>
+
+    <details>
+      <summary>Is this medical advice?</summary>
+      <p>No. Moodbound is a tracking and pattern-detection tool. It is not a diagnostic device, not a substitute for clinical care, and not a crisis service. If it flags something, treat that as information to bring to a clinician, not a verdict.</p>
+    </details>
+
+    <details>
+      <summary>Do I need Apple Health to use it?</summary>
+      <p>No. You can use Moodbound as a check-in-only app. You'll get less out of the pattern detection without biometric signals, but mood, sleep logs, medications, and triggers still work.</p>
+    </details>
+
+    <details>
+      <summary>Does my data leave my phone?</summary>
+      <p>Only for weather lookups: your location at 1 km precision, sent to Open-Meteo. Nothing else.</p>
+    </details>
+
+    <details>
+      <summary>Is there an AI rephraser?</summary>
+      <p>Not in the App Store version. The open source code includes an optional NVC Rephraser, a recommended AI companion that turns reactive statements into the Nonviolent Communication format (observation, feeling, need, request). If you build from source and supply your own AWS Bedrock credentials, you can enable it. When you use it, the text you type is sent over HTTPS to AWS; no other data leaves your phone.</p>
+    </details>
+
+    <details>
+      <summary>How do I delete everything?</summary>
+      <p>Uninstalling the app deletes all Moodbound data from your phone. You can also export everything to a JSON file from Settings before you do.</p>
+    </details>
+
+    <details>
+      <summary>How is this different from Bearable, Daylio, or Apple's built-in mood tracking?</summary>
+      <p>Those are diaries. They're good diaries, and for some people a diary is enough. Moodbound is built around the observation that in bipolar disorder the person having the episode is often the last to notice, so it focuses on automatic pattern detection from biometrics rather than self-report alone.</p>
+    </details>
+
+    <details>
+      <summary>Is it really free? What's the catch?</summary>
+      <p>Really free. No ads, no in-app purchases, no subscription, no premium tier. The source is MIT-licensed and public. The App Store version is just a signed build so you don't have to compile it yourself.</p>
+    </details>
+
+    <details>
+      <summary>Will there be an Android version?</summary>
+      <p>Not planned. The app depends on HealthKit, which is iOS-only.</p>
+    </details>
+
+    <details>
+      <summary>How can I report a bug or ask a question?</summary>
+      <p>Open an issue on <a href="https://github.com/Evoke4350/moodbound-free/issues">GitHub</a>.</p>
+    </details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap">
+    <h2>Try it.</h2>
+    <p>Free on the App Store. MIT source on GitHub.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="https://apps.apple.com/us/app/moodbound/id6752506815">App Store</a>
+      <a class="btn btn-ghost" href="https://github.com/Evoke4350/moodbound-free">Source code</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Moodbound is open source under the MIT license.</p>
+    <nav aria-label="Footer">
+      <a href="privacy.html">Privacy</a>
+      <a href="https://github.com/Evoke4350/moodbound-free">Source</a>
+      <a href="https://github.com/Evoke4350/moodbound-free/blob/main/LICENSE">License</a>
+      <a href="https://github.com/Evoke4350/moodbound-free/issues">Issues</a>
+    </nav>
+    <p class="crisis">If you are in crisis, please contact a local crisis line. In the US: call or text 988.</p>
+  </div>
+</footer>
+
+</body>
+</html>
